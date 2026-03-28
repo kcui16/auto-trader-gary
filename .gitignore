@@ -1,0 +1,25 @@
+# Ignore build output
+/bin/
+/obj/
+AutoTrader.Tests/obj/
+AutoTrader.Tests/bin/
+auto-trader.sln.DotSettings.user
+
+# Ignore Visual Studio temporary files, build results, and
+test results
+[Dd]ebug/
+[Rr]elease/
+[xX][64]/
+[Aa][Rr][Mm][Oo][Rr][Aa][Tt][Ee]/
+[Ss][Oo][Oo][Nn][Aa][Nn][Ss]/
+## Visual Studio Code
+.vscode/
+
+# Backup files
+*~
+*.bak
+*.swp
+
+.DS_Store
+Thumbs.db
+.idea/
